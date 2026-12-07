@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Yejun 👋
 
-<!--
-**yejunlee37/yejunlee37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.S. in Mechanical and Biomedical Engineering (Aug 2026)  
+Researching **medical imaging AI**, with a focus on **3D vision-language models for brain MRI**.
 
-Here are some ideas to get you started:
+### 🔬 Research
+- **3D Vision-Language Model for Multiple Sclerosis** — lesion detection and clinical report generation from brain MRI (M.S. thesis, journal submission in progress)
+- **Unsupervised anomaly detection** — VAE- and diffusion-based lesion detection in brain MRI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+Python · PyTorch · MONAI · Hugging Face Transformers
+
+### 📫 Contact
+- Email: yejun.lee@ewha.ac.kr
